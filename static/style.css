@@ -1,0 +1,147 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f4c81,#4facfe);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.container{
+    width:100%;
+    max-width:1100px;
+    background:#fff;
+    border-radius:15px;
+    padding:35px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+h1{
+    text-align:center;
+    color:#0f4c81;
+    margin-bottom:30px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.grid label{
+    font-weight:bold;
+    color:#333;
+    margin-bottom:5px;
+    display:block;
+}
+
+.grid input,
+.grid select{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+    outline:none;
+    transition:.3s;
+}
+
+.grid input:focus,
+.grid select:focus{
+    border-color:#0f4c81;
+    box-shadow:0 0 5px rgba(15,76,129,.4);
+}
+
+.button-box{
+    text-align:center;
+    margin-top:30px;
+}
+
+button{
+    background:#0f4c81;
+    color:white;
+    border:none;
+    padding:15px 40px;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#08365a;
+}
+
+.result-card{
+    max-width:600px;
+    margin:auto;
+    text-align:center;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.result-card h2{
+    margin-bottom:20px;
+    color:#0f4c81;
+}
+
+.result{
+    font-size:30px;
+    font-weight:bold;
+    margin:20px 0;
+}
+
+.confidence{
+    font-size:22px;
+    color:#555;
+    margin-bottom:30px;
+}
+
+.leave{
+    color:red;
+}
+
+.stay{
+    color:green;
+}
+
+a{
+    text-decoration:none;
+}
+
+.back-btn{
+    background:#0f4c81;
+    color:white;
+    padding:12px 25px;
+    border-radius:8px;
+    display:inline-block;
+}
+
+.back-btn:hover{
+    background:#08365a;
+}
+
+@media(max-width:768px){
+
+.grid{
+    grid-template-columns:1fr;
+}
+
+.container{
+    padding:20px;
+}
+
+button{
+    width:100%;
+}
+
+}

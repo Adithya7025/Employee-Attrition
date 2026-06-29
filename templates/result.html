@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Prediction Result</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="result-card">
+
+<h2>Employee Attrition Prediction</h2>
+
+{% if color=="red" %}
+
+<div class="result leave">
+⚠ {{ result }}
+</div>
+
+{% else %}
+
+<div class="result stay">
+✅ {{ result }}
+</div>
+
+{% endif %}
+
+<div class="confidence">
+
+Confidence : {{ confidence }} %
+
+</div>
+
+<a href="/" class="back-btn">
+
+Predict Another Employee
+
+</a>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Employee Attrition Prediction</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Employee Attrition Prediction System</h1>
+
+<form action="/predict" method="POST">
+
+<div class="grid">
+
+<label>Age</label>
+<input type="number" name="Age" min="18" max="60" required>
+
+<label>Business Travel</label>
+<select name="BusinessTravel" required>
+<option value="Non-Travel">Non Travel</option>
+<option value="Travel_Frequently">Travel Frequently</option>
+<option value="Travel_Rarely" selected>Travel Rarely</option>
+</select>
+
+<label>Daily Rate</label>
+<input type="number" name="DailyRate" required>
+
+<label>Department</label>
+<select name="Department" required>
+<option value="Human Resources">Human Resources</option>
+<option value="Research & Development" selected>Research & Development</option>
+<option value="Sales">Sales</option>
+</select>
+
+<label>Distance From Home (Miles)</label>
+<input type="number" name="DistanceFromHome" required>
+
+<label>Education</label>
+<select name="Education" required>
+<option value="1">Below College</option>
+<option value="2">College</option>
+<option value="3" selected>Bachelor</option>
+<option value="4">Master</option>
+<option value="5">Doctor</option>
+</select>
+
+<label>Education Field</label>
+<select name="EducationField" required>
+<option value="Human Resources">Human Resources</option>
+<option value="Life Sciences">Life Sciences</option>
+<option value="Marketing">Marketing</option>
+<option value="Medical" selected>Medical</option>
+<option value="Other">Other</option>
+<option value="Technical Degree">Technical Degree</option>
+</select>
+
+<label>Environment Satisfaction</label>
+<select name="EnvironmentSatisfaction" required>
+<option value="1">Low</option>
+<option value="2">Medium</option>
+<option value="3">High</option>
+<option value="4">Very High</option>
+</select>
+
+<label>Gender</label>
+<select name="Gender" required>
+<option value="Female">Female</option>
+<option value="Male" selected>Male</option>
+</select>
+
+<label>Hourly Rate</label>
+<input type="number" name="HourlyRate" required>
+
+<label>Job Involvement</label>
+<select name="JobInvolvement" required>
+<option value="1">Low</option>
+<option value="2">Medium</option>
+<option value="3" selected>High</option>
+<option value="4">Very High</option>
+</select>
+
+<label>Job Level</label>
+<select name="JobLevel" required>
+<option value="1">Entry Level</option>
+<option value="2">Junior Level</option>
+<option value="3">Mid Level</option>
+<option value="4">Senior Level</option>
+<option value="5">Executive Level</option>
+</select>
+
+<label>Job Role</label>
+<select name="JobRole" required>
+<option value="Healthcare Representative">Healthcare Representative</option>
+<option value="Human Resources">Human Resources</option>
+<option value="Laboratory Technician">Laboratory Technician</option>
+<option value="Manager">Manager</option>
+<option value="Manufacturing Director">Manufacturing Director</option>
+<option value="Research Director">Research Director</option>
+<option value="Research Scientist">Research Scientist</option>
+<option value="Sales Executive">Sales Executive</option>
+<option value="Sales Representative">Sales Representative</option>
+</select>
+
+<label>Job Satisfaction</label>
+<select name="JobSatisfaction" required>
+<option value="1">Low</option>
+<option value="2">Medium</option>
+<option value="3">High</option>
+<option value="4">Very High</option>
+</select>
+
+<label>Marital Status</label>
+<select name="MaritalStatus" required>
+<option value="Divorced">Divorced</option>
+<option value="Married">Married</option>
+<option value="Single">Single</option>
+</select>
+
+<label>Monthly Income</label>
+<input type="number" name="MonthlyIncome" required>
+
+<label>Monthly Rate</label>
+<input type="number" name="MonthlyRate" required>
+
+<label>Number of Companies Worked</label>
+<input type="number" name="NumCompaniesWorked" min="0" required>
+
+<label>Over Time</label>
+<select name="OverTime" required>
+<option value="No">No</option>
+<option value="Yes">Yes</option>
+</select>
+
+<label>Percent Salary Hike (%)</label>
+<input type="number" name="PercentSalaryHike" required>
+
+<label>Performance Rating</label>
+<select name="PerformanceRating" required>
+<option value="3">Good</option>
+<option value="4">Excellent</option>
+</select>
+
+<label>Relationship Satisfaction</label>
+<select name="RelationshipSatisfaction" required>
+<option value="1">Low</option>
+<option value="2">Medium</option>
+<option value="3">High</option>
+<option value="4">Very High</option>
+</select>
+
+<label>Stock Option Level</label>
+<select name="StockOptionLevel" required>
+<option value="0">None</option>
+<option value="1">Low</option>
+<option value="2">Medium</option>
+<option value="3">High</option>
+</select>
+
+<label>Total Working Years</label>
+<input type="number" name="TotalWorkingYears" required>
+
+<label>Training Times Last Year</label>
+<input type="number" name="TrainingTimesLastYear" min="0" required>
+
+<label>Work-Life Balance</label>
+<select name="WorkLifeBalance" required>
+<option value="1">Bad</option>
+<option value="2">Good</option>
+<option value="3">Better</option>
+<option value="4">Best</option>
+</select>
+
+<label>Years At Company</label>
+<input type="number" name="YearsAtCompany" required>
+
+<label>Years In Current Role</label>
+<input type="number" name="YearsInCurrentRole" required>
+
+<label>Years Since Last Promotion</label>
+<input type="number" name="YearsSinceLastPromotion" required>
+
+<label>Years With Current Manager</label>
+<input type="number" name="YearsWithCurrManager" required>
+
+</div>
+
+<div class="button-box">
+
+<button type="submit">
+
+Predict Employee Attrition
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>
